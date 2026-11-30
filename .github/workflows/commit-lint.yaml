@@ -15,4 +15,4 @@ concurrency:
 jobs:
   commit-lint:
     name: Commit Lint
-    uses: seanthimons/baseline/.github/workflows/commit-lint.yaml@e53831a23ef8f543c3fee58edd390089b0f13a27 # v1.4.0
+    uses: seanthimons/baseline/.github/workflows/commit-lint.yaml@067b932909c9ca4cdce189717c99a62a812d3db9 # v2.2.1
