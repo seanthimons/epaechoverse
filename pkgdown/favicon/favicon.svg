@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1236" height="1236" viewBox="-35 57 1236 1236" role="img" aria-labelledby="title desc">
+  <title id="title">echoverse</title>
+  <desc id="desc">A river winds between sage and turquoise hills in a navy hexagon.</desc>
+  <g id="hexagon" inkscape:groupmode="layer" inkscape:label="Hexagon">
+    <path id="border" fill="#00D6CD" d="M583 57 1118.2 366V984L583 1293 47.8 984V366Z"/>
+    <path id="background" fill="#031D40" d="M583 80 1098.3 377.5V972.5L583 1270 67.7 972.5V377.5Z"/>
+  </g>
+  <g id="left-bank" inkscape:groupmode="layer" inkscape:label="Left bank" fill="#A1DA95" transform="translate(0 94)">
+    <path id="left-ridge" d="M188 461       C290 447 329 363 407 366       C484 366 513 440 637 449       C508 451 480 380 407 382       C338 382 294 465 188 461Z"/>
+    <path id="left-foothill" d="M151 524       C211 462 251 499 361 435       C450 383 488 439 594 455       C493 449 452 402 370 447       C254 511 234 468 151 524Z"/>
+    <path id="left-outer-bend" d="M171 538       C230 488 284 515 388 466       C448 437 497 465 586 464       C618 465 593 483 545 487       C432 497 360 508 392 553       C431 603 402 599 326 605       C244 614 197 638 151 670       C204 607 266 599 352 588       C406 582 390 576 374 553       C342 504 440 490 533 482       C571 479 586 476 589 471       C494 476 455 450 397 478       C304 523 246 493 171 538Z"/>
+    <path id="left-middle-bend" d="M149 730       C203 603 441 640 441 584       C441 555 341 526 462 492       C364 528 461 551 461 584       C461 649 216 625 149 730Z"/>
+    <path id="left-inner-bend" d="M170 769       C226 628 490 657 490 599       C490 572 436 560 436 530       L455 530       C455 546 511 565 511 599       C511 670 250 645 170 769Z"/>
+    <path id="left-foreground" d="M203 796       C283 645 542 681 542 612       C542 572 436 564 436 530       C436 485 614 487 612 470       C611 462 574 457 555 455       C702 465 616 486 528 495       C463 502 432 531 475 548       C522 566 626 578 626 625       C626 685 307 673 203 796Z       M482 556       C555 580 567 598 563 621       C560 640 533 654 502 663       C556 658 592 650 592 625       C592 595 541 574 482 556Z" fill-rule="evenodd"/>
+  </g>
+  <g id="right-bank" inkscape:groupmode="layer" inkscape:label="Right bank" fill="#00D8CD" transform="translate(0 94)">
+    <path id="right-ridge" d="M624 519       C731 510 771 447 854 459       C910 467 937 502 995 509       C921 512 894 470 837 470       C770 470 731 524 624 519Z"/>
+    <path id="right-foothill" d="M674 528       C755 521 792 488 842 490       C901 491 965 507 1008 546       C958 520 890 500 841 502       C784 504 748 534 674 528Z"/>
+    <path id="right-lower-hill" d="M723 536       C798 535 837 504 933 537       C951 543 966 549 978 556       C836 512 798 546 723 536Z"/>
+    <path id="right-outer-bend" d="M592 444       C670 450 690 459 690 475       C690 500 576 500 571 519       C566 537 631 543 679 554       C848 591 885 696 713 726       C621 742 512 761 460 795       C514 745 665 736 745 701       C829 664 797 601 691 570       C640 555 542 544 540 525       C537 504 627 497 665 482       C699 468 645 450 592 444Z"/>
+    <path id="right-middle-bend" d="M635 502       C518 544 796 515 877 629       C933 708 836 737 754 757       C700 770 624 780 577 794       C643 742 817 753 854 686       C890 621 792 574 693 554       C636 542 526 531 635 502Z"/>
+    <path id="right-inner-bend" d="M711 540       C821 545 968 601 962 681       C956 768 811 779 730 796       C785 770 922 759 930 687       C938 614 798 564 711 540Z"/>
+    <path id="right-foreground" d="M791 544       C984 555 1097 702 935 776       C1057 680 985 582 791 544Z"/>
+  </g>
+  <!-- The two later e's reuse the first outline. No font is required. -->
+</svg>

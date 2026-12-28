@@ -13,3 +13,4 @@
 ^\.gitleaks\.toml$
 ^\.gitattributes$
 ^docs$
+^pkgdown$

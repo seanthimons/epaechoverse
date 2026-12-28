@@ -1,4 +1,4 @@
-# echoverse
+# echoverse<img src="man/figures/logo.svg" align="right" height="139" alt="" />
 
 An R client for the web services of the U.S. EPA's
 [Enforcement and Compliance History Online (ECHO)](https://echo.epa.gov/tools/web-services)
