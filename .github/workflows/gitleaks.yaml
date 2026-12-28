@@ -20,6 +20,6 @@ concurrency:
 jobs:
   gitleaks:
     name: Gitleaks
-    uses: seanthimons/baseline/.github/workflows/gitleaks.yaml@e53831a23ef8f543c3fee58edd390089b0f13a27 # v1.4.0
+    uses: seanthimons/baseline/.github/workflows/gitleaks.yaml@0361db90d5b630dc8d204fb83cc5d17b8925a348 # v2.3.1
     secrets:
       GITLEAKS_LICENSE: ${{ secrets.GITLEAKS_LICENSE }}
